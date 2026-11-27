@@ -1,2 +1,3 @@
 # hello-world
-test
+
+This is a repository for learning how to use GitHub.
